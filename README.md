@@ -132,12 +132,6 @@ VaultGuard/
 - **Drag-and-drop** file support.
 
 
-## Team Members
-Project: VaultGuard – Making Everyday Cybersecurity Simple
-1. Udisha  – RA2511003011714
-2. Shreyas – RA2511003011699
-3. Sritam – RA2511003011682
-
 
 ## Disclaimer
 
